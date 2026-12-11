@@ -15,9 +15,7 @@ I build and maintain the software that eCommerce businesses rely on: checkout an
 
 My strongest specialization is **Magento 1 and OpenMage LTS**, down to the PHP, SQL, EAV, caching, indexing, integrations, and infrastructure underneath.
 
-I work from the backend and infrastructure up: understand the existing system, find the actual constraint, and build the smallest fix that fits the platform, without rewriting what still works.
-
-**CoreCommerce Technologies** does eCommerce software development for businesses that need a specialist for their platform.
+**Currently accepting new eCommerce development projects** · [Get in touch](#get-in-touch)
 
 15 anonymized project write-ups on B2B tax logic, search relevance, Varnish internals, custom indexers, and integrations: **[corecommerce.ge/case-studies](https://corecommerce.ge/case-studies)**
 
@@ -34,12 +32,12 @@ When I hit a core bug in a project, I fix it upstream. Merged so far:
 
 **[OpenMage LTS](https://github.com/OpenMage/magento-lts)**
 
+* [#5844](https://github.com/OpenMage/magento-lts/pull/5844) Keep super attribute prices when associated products of a configurable product change
+* [#5846](https://github.com/OpenMage/magento-lts/pull/5846) Set the order in process when a shipment is registered
+* [#5866](https://github.com/OpenMage/magento-lts/pull/5866) Prevent PHP 8.5 deprecations for unsaved quote items and addresses in Tax and SalesRule
+* [#5929](https://github.com/OpenMage/magento-lts/pull/5929) Restore the translator area when store emulation stops
 * [#5931](https://github.com/OpenMage/magento-lts/pull/5931) Remove calls to the nonexistent `catalog_entity/convert` resource model
 * [#5930](https://github.com/OpenMage/magento-lts/pull/5930) Document how to patch the deployed core with vaimo/composer-patches
-* [#5929](https://github.com/OpenMage/magento-lts/pull/5929) Restore the translator area when store emulation stops
-* [#5866](https://github.com/OpenMage/magento-lts/pull/5866) Prevent PHP 8.5 deprecations for unsaved quote items and addresses in Tax and SalesRule
-* [#5846](https://github.com/OpenMage/magento-lts/pull/5846) Set the order in process when a shipment is registered
-* [#5844](https://github.com/OpenMage/magento-lts/pull/5844) Keep super attribute prices when associated products of a configurable product change
 
 **[Mage-OS](https://github.com/mage-os/mageos-magento2)**
 
@@ -61,18 +59,9 @@ When I hit a core bug in a project, I fix it upstream. Merged so far:
 | ------------------ | ------------------------------------------------------------------------------------- |
 | **eCommerce**      | Magento 1, OpenMage LTS                                                               |
 | **Backend**        | PHP, SQL, Bash, REST/SOAP APIs, custom module development                             |
-| **Frontend**       | JavaScript, TypeScript, React, Astro, HTML5, CSS3, LESS, SCSS, jQuery, Node.js        |
-| **Infrastructure** | Docker, Linux (Ubuntu/Debian), Nginx, Apache, Varnish, Redis, CI/CD, Git, VMware, VPN |
+| **Frontend**       | JavaScript, jQuery, HTML5, CSS3, LESS, SCSS                                           |
+| **Infrastructure** | Docker, Linux (Ubuntu/Debian), Nginx, Apache, Varnish, Redis, CI/CD, Git              |
 | **Data**           | MySQL, MariaDB                                                                        |
-| **Enterprise**     | Active Directory, Exchange Server, DATEV                                              |
-
-## Currently
-
-Accepting new eCommerce development projects.
-
-Most of my work is custom backend business logic and features for B2B and B2C shops: checkout flows, pricing and tax rules, catalog and search behaviour, ERP and carrier integrations, and platform-specific functionality.
-
-I also work on the engineering around those systems: performance analysis, infrastructure, CI/CD, static analysis, and upgrade safety for OpenMage LTS codebases.
 
 ## Get In Touch
 
