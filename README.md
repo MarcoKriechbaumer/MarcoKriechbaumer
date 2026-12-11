@@ -23,6 +23,13 @@ I work from the backend and infrastructure up: understand the existing system, f
 
 ## Open Source
 
+**Projects I maintain**
+
+* [n98-magerun-php8](https://github.com/MarcoKriechbaumer/n98-magerun-php8) · Fork of [netz98/n98-magerun](https://github.com/netz98/n98-magerun), the CLI tool for Magento 1, ported to PHP 8.2 - 8.5 and current OpenMage LTS releases. On [Packagist](https://packagist.org/packages/marcokriechbaumer/n98-magerun-php8)
+* [phpstan-openmage](https://github.com/MarcoKriechbaumer/phpstan-openmage) · PHPStan rules and config checks for OpenMage / Magento 1: code that breaks on upgrades (removed classes and methods, ignored rewrites, dead observers) plus everyday issues like N+1 loads and hardcoded store IDs
+
+**Upstream contributions**
+
 When I hit a core bug in a project, I fix it upstream. Merged so far:
 
 **[OpenMage LTS](https://github.com/OpenMage/magento-lts)**
