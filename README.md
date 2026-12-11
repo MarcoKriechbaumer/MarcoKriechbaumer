@@ -13,13 +13,30 @@
 
 I build and maintain the software that eCommerce businesses rely on: checkout and pricing logic, catalog and search behaviour, ERP and carrier integrations, performance-critical backend systems, and the custom functionality that off-the-shelf extensions cannot provide.
 
-My strongest specialization is **Magento 1 and OpenMage LTS**, with deep experience in the underlying PHP, SQL, EAV, caching, indexing, integrations, and infrastructure that keep complex commerce platforms running reliably.
+My strongest specialization is **Magento 1 and OpenMage LTS**, down to the PHP, SQL, EAV, caching, indexing, integrations, and infrastructure underneath.
 
-I approach eCommerce development from the backend and infrastructure up: understand the existing system, identify the real constraint, and implement the smallest robust solution that fits the platform rather than forcing unnecessary rewrites.
+I work from the backend and infrastructure up: understand the existing system, find the actual constraint, and build the smallest fix that fits the platform, without rewriting what still works.
 
-**CoreCommerce Technologies** focuses on eCommerce software development for businesses that need deep technical expertise rather than a general-purpose agency.
+**CoreCommerce Technologies** does eCommerce software development for businesses that need a specialist for their platform.
 
-15 anonymized project write-ups, covering topics from B2B tax logic and search relevance to Varnish internals, custom indexers, and complex integrations: **[corecommerce.ge/case-studies](https://corecommerce.ge/case-studies)**
+15 anonymized project write-ups on B2B tax logic, search relevance, Varnish internals, custom indexers, and integrations: **[corecommerce.ge/case-studies](https://corecommerce.ge/case-studies)**
+
+## Open Source
+
+When I hit a core bug in a project, I fix it upstream. Merged so far:
+
+**[OpenMage LTS](https://github.com/OpenMage/magento-lts)**
+
+* [#5931](https://github.com/OpenMage/magento-lts/pull/5931) Remove calls to the nonexistent `catalog_entity/convert` resource model
+* [#5930](https://github.com/OpenMage/magento-lts/pull/5930) Document how to patch the deployed core with vaimo/composer-patches
+* [#5929](https://github.com/OpenMage/magento-lts/pull/5929) Restore the translator area when store emulation stops
+* [#5866](https://github.com/OpenMage/magento-lts/pull/5866) Prevent PHP 8.5 deprecations for unsaved quote items and addresses in Tax and SalesRule
+* [#5846](https://github.com/OpenMage/magento-lts/pull/5846) Set the order in process when a shipment is registered
+* [#5844](https://github.com/OpenMage/magento-lts/pull/5844) Keep super attribute prices when associated products of a configurable product change
+
+**[Mage-OS](https://github.com/mage-os/mageos-magento2)**
+
+* [#483](https://github.com/mage-os/mageos-magento2/pull/483) Give fixture admin users a password the PCI 4 rules accept
 
 ## What I Work On
 
@@ -46,9 +63,9 @@ I approach eCommerce development from the backend and infrastructure up: underst
 
 Accepting new eCommerce development projects.
 
-Most of my work centres on **custom backend business logic and feature development for B2B and B2C commerce platforms**: checkout flows, pricing and tax rules, catalog and search behaviour, ERP and carrier integrations, and platform-specific functionality.
+Most of my work is custom backend business logic and features for B2B and B2C shops: checkout flows, pricing and tax rules, catalog and search behaviour, ERP and carrier integrations, and platform-specific functionality.
 
-I also work on the engineering around those systems where necessary, including performance analysis, infrastructure, CI/CD, static analysis, and upgrade safety for OpenMage LTS codebases.
+I also work on the engineering around those systems: performance analysis, infrastructure, CI/CD, static analysis, and upgrade safety for OpenMage LTS codebases.
 
 ## Get In Touch
 
